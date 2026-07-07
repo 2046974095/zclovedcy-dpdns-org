@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>zclovedcy</title>
+  <meta name="description" content="zclovedcy 的个人主页" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>" />
+  <style>
+    /* ===== Reset & Base ===== */
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans SC', sans-serif;
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      color: #e0e0e0;
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    a { color: #a78bfa; text-decoration: none; transition: color 0.2s; }
+    a:hover { color: #c4b5fd; }
+
+    /* ===== Container ===== */
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 60px 24px;
+    }
+
+    /* ===== Header / Avatar ===== */
+    .header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+
+    .avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 48px;
+      color: #fff;
+      margin: 0 auto 20px;
+      box-shadow: 0 8px 32px rgba(102, 126, 234, 0.3);
+      user-select: none;
+    }
+
+    .header h1 {
+      font-size: 32px;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: -0.5px;
+    }
+
+    .header p {
+      font-size: 16px;
+      color: #9ca3af;
+      margin-top: 8px;
+    }
+
+    /* ===== Section ===== */
+    .section {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 24px;
+    }
+
+    .section h2 {
+      font-size: 18px;
+      font-weight: 600;
+      color: #a78bfa;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section p {
+      color: #d1d5db;
+      font-size: 15px;
+    }
+
+    /* ===== Social Links ===== */
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .social-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      background: rgba(167, 139, 250, 0.1);
+      border: 1px solid rgba(167, 139, 250, 0.2);
+      border-radius: 8px;
+      font-size: 14px;
+      color: #c4b5fd;
+      transition: all 0.2s;
+    }
+
+    .social-links a:hover {
+      background: rgba(167, 139, 250, 0.2);
+      border-color: rgba(167, 139, 250, 0.4);
+      transform: translateY(-2px);
+    }
+
+    /* ===== Skills / Tags ===== */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .tag {
+      padding: 4px 14px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      font-size: 13px;
+      color: #d1d5db;
+    }
+
+    /* ===== Footer ===== */
+    .footer {
+      text-align: center;
+      padding: 32px 0 16px;
+      color: #6b7280;
+      font-size: 13px;
+    }
+
+    .footer a { color: #6b7280; }
+    .footer a:hover { color: #9ca3af; }
+
+    /* ===== Animations ===== */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .section { animation: fadeUp 0.6s ease both; }
+    .section:nth-child(2) { animation-delay: 0.1s; }
+    .section:nth-child(3) { animation-delay: 0.2s; }
+    .section:nth-child(4) { animation-delay: 0.3s; }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 520px) {
+      .container { padding: 32px 16px; }
+      .avatar { width: 96px; height: 96px; font-size: 36px; }
+      .header h1 { font-size: 26px; }
+      .section { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- ===== 头像 & 标题 ===== -->
+  <header class="header">
+    <div class="avatar">✨</div>
+    <h1>zclovedcy</h1>
+    <p>开发者 · 创造者 · 学习者</p>
+  </header>
+
+  <!-- ===== 关于我 ===== -->
+  <section class="section">
+    <h2>📖 关于我</h2>
+    <p>
+      热爱技术与创造，持续探索前端、云计算和自动化领域。
+      相信技术可以改变世界，也相信微小而持续的进步终将带来巨大的改变。
+    </p>
+  </section>
+
+  <!-- ===== 技能 ===== -->
+  <section class="section">
+    <h2>🛠️ 技能</h2>
+    <div class="tags">
+      <span class="tag">HTML & CSS</span>
+      <span class="tag">JavaScript</span>
+      <span class="tag">Python</span>
+      <span class="tag">React</span>
+      <span class="tag">Node.js</span>
+      <span class="tag">Cloudflare</span>
+      <span class="tag">Linux</span>
+      <span class="tag">Git</span>
+    </div>
+  </section>
+
+  <!-- ===== 联系 / 社交 ===== -->
+  <section class="section">
+    <h2>🌐 链接</h2>
+    <div class="social-links">
+      <a href="#" target="_blank" rel="noopener">🐙 GitHub</a>
+      <a href="#" target="_blank" rel="noopener">📧 Email</a>
+      <a href="#" target="_blank" rel="noopener">🐦 Twitter</a>
+      <a href="#" target="_blank" rel="noopener">💬 博客</a>
+    </div>
+  </section>
+
+  <!-- ===== 座右铭 ===== -->
+  <section class="section">
+    <h2>💡 格言</h2>
+    <p style="font-style: italic; color: #a78bfa;">
+      "Stay hungry, stay foolish."
+    </p>
+  </section>
+
+  <!-- ===== 页脚 ===== -->
+  <footer class="footer">
+    <p>© 2026 zclovedcy · 由 <a href="https://pages.cloudflare.com" target="_blank" rel="noopener">Cloudflare Pages</a> 强力驱动</p>
+  </footer>
+
+</div>
+
+</body>
+</html>
